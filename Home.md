@@ -1,4 +1,4 @@
-#Welcome to the BCMOJ wiki!
+# Welcome to the BCMOJ wiki!
 
 ## 目录
 ---
