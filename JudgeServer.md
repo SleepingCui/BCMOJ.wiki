@@ -134,13 +134,13 @@ JSON格式配置示例:
 
 | 错误码 | 含义         |
 | ------ | ------------ |
-| -5     | 安全检查失败 |
-| -4     | 编译错误     |
-| -3     | 答案错误     |
-| 2      | 时间限制超出 |
-| 4      | 运行时错误   |
-| 5      | 系统错误     |
-| 1      | 通过         |
+| -5     | Security Check Failed |
+| -4     | Compile Error     |
+| -3     | Wrong Answer     |
+| 2      | Real Time Limit Exceeded |
+| 4      | Runtime Error   |
+| 5      | System Error     |
+| 1      | Accepted         |
 
 ## 5. 部署与配置
 
