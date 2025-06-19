@@ -11,7 +11,7 @@ BCMOJ Judge Server 是一个用于在线编程评测的系统，主要功能包�
 
 - 以json形式返回评测结果
 
-## 项目架构
+## 1.项目架构
 ### 目录结构
 ```text
 Judger/
@@ -38,7 +38,7 @@ Judger/
             resources/
                 └── log4j2.xml
 ```
-### 组件图
+### 2.组件图
 ```mermaid
 graph LR
     A[Client App] <--> B[Network Server]
@@ -59,7 +59,7 @@ graph LR
 | ConfigProcess   | 配置管理                     |
 | KWFileWriter    | 关键词文件管理               |
 
-## 工作流程
+## 3.工作流程
 ### 评测流程
 
 ```mermaid
