@@ -1,3 +1,10 @@
+> [!WARNING]
+> **该版本已过时!**
+
+
+
+
+
 ## 1.Introduction
 BCMOJ Judge Server 是一个用于在线编程评测的系统，主要功能包括：
 
