@@ -1,3 +1,6 @@
+> [!WARNING]
+> **该版本已过时!**
+
 ## 1. 系统架构总览
 ```mermaid
 graph TD
