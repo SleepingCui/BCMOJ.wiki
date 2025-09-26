@@ -13,8 +13,8 @@
 建议按照以下顺序进行部署与配置：
 
 1.  **[安装](安装)** - 系统环境准备与核心服务部署。
-2.  **[配置](github.com/SleepingCui/BCMOJ/wiki/配置)** - 系统参数详解与个性化设置。
-3.  **[故障排除](github.com/SleepingCui/BCMOJ/wiki/故障排除)** - 常见问题与解决方案。
+2.  **[配置](配置)** - 系统参数详解与个性化设置。
+3.  **[故障排除](故障排除)** - 常见问题与解决方案。
 
 ---
 
@@ -22,9 +22,9 @@
 
 | 文档 | 描述 | 状态 |
 | :--- | :--- | :--- |
-| [**安装**](github.com/SleepingCui/BCMOJ/wiki/安装) | 包含环境依赖、服务部署与初始化的完整流程。 | 可用 |
-| [**配置**](/github.com/SleepingCui/BCMOJ/wiki/配置) | WebApp 与 JudgeServer 的配置项说明与管理方法。 | 基础完成 |
-| [**故障排除**](github.com/SleepingCui/BCMOJ/wiki/故障排除) | 汇总了在部署与运行过程中可能遇到的错误及其解决方法。 | 持续更新 |
+| [**安装**](安装) | 包含环境依赖、服务部署与初始化的完整流程。 | 可用 |
+| [**配置**](配置) | WebApp 与 JudgeServer 的配置项说明与管理方法。 | 基础完成 |
+| [**故障排除**](故障排除) | 汇总了在部署与运行过程中可能遇到的错误及其解决方法。 | 持续更新 |
 
 ---
 
@@ -43,7 +43,7 @@
 
 如果本文档未能解决您遇到的问题：
 
-1.  请先查阅 **[故障排除](github.com/SleepingCui/BCMOJ/wiki/%E6%95%85%E9%9A%9C%E6%8E%92%E9%99%A4)** 页面及现有的 [Issues](https://github.com/SleepingCui/BCMOJ/issues) 列表。
+1.  请先查阅 **[故障排除](故障排除)** 页面及现有的 [Issues](https://github.com/SleepingCui/BCMOJ/issues) 列表。
 2.  若问题依然未解决，请提交新的 Issue，并务必包含以下信息：
     *   详细的问题描述
     *   相关日志或错误信息
