@@ -12,7 +12,7 @@
 
 建议按照以下顺序进行部署与配置：
 
-1.  **[安装](github.com/SleepingCui/BCMOJ/wiki/安装)** - 系统环境准备与核心服务部署。
+1.  **[安装](/wiki/安装)** - 系统环境准备与核心服务部署。
 2.  **[配置](github.com/SleepingCui/BCMOJ/wiki/配置)** - 系统参数详解与个性化设置。
 3.  **[故障排除](github.com/SleepingCui/BCMOJ/wiki/故障排除)** - 常见问题与解决方案。
 
