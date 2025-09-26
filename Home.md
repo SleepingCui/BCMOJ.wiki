@@ -2,7 +2,7 @@
 
 欢迎访问 BCMOJ 在线评测系统的文档中心。本文档旨在为系统管理员提供部署、配置与维护指南。
 
-> [!WARNING]
+> [!IMPORTANT]
 > 本文档与项目均处于开发阶段，部分内容尚不完整。
 > 若您发现任何问题或存在疑问，欢迎通过 [Issues](https://github.com/SleepingCui/BCMOJ/issues) 反馈！
 
